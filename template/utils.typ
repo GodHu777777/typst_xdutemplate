@@ -1,7 +1,9 @@
 #import "../config.typ": *
 
 
-#let hei(body)  = text(font: "SimHei", body)
+// Windows 字体：text(font: "SimHei", body)
+// Linux 字体：
+#let hei(body)  = text(font: "Noto Sans CJK SC", body)
 #let kai(body)  = text(font: "KaiTi", body)
 
 #let headings = state("headings",())

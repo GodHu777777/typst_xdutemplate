@@ -22,14 +22,20 @@
   set align(center)
   pad(image("name.jpg",width: 55% ),left: 0.2cm)
   v(.8cm)
-  text(font: "SimHei",size: 42pt,tracking: 6pt)[本科毕业设计论文]
+  // Windows: text(font: "SimHei",size: 42pt,tracking: 6pt)[本科毕业设计论文]
+  // Linux:
+  text(font: "Noto Sans CJK SC",size: 42pt,tracking: 6pt)[本科毕业设计论文]
   v(1.3cm)
   pad(image("logo.png"),left: 1cm)
   v(0cm)
   {
-    set text(font: "SimSun",size: 15pt)
+    // Windows: set text(font: "SimSun",size: 15pt)
+    // Linux:
+    set text(font: "Noto Serif CJK SC",size: 15pt)
     show grid.cell.where(x: 0): it => strong(text(it))
-    let title-fromat = it=>text(font:("Times New Roman","SimHei"),size: 16pt,(it))
+    // Windows: let title-fromat = it=>text(font:("Times New Roman","SimHei"),size: 16pt,(it))
+    // Linux:
+    let title-fromat = it=>text(font:("Times New Roman","Noto Sans CJK SC"),size: 16pt,(it))
 
     let tablebody = (      [题 #sp 目],title-fromat(config.title.at(0)),
       [],title-fromat(config.title.at(1)),

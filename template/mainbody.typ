@@ -20,9 +20,13 @@
 
 	show heading.where(level: 4): set text(weight: "regular")
 
-  show math.equation: set text(font: ("New Computer Modern Math", "SimHei"))
+  // Windows: show math.equation: set text(font: ("New Computer Modern Math", "SimHei"))
+  // Linux:
+  show math.equation: set text(font: ("New Computer Modern Math", "Noto Sans CJK SC"))
 	set math.equation(numbering: it=>{
-    set text(font: ("Times New Roman","SimSun"))
+    // Windows: set text(font: ("Times New Roman","SimSun"))
+    // Linux:
+    set text(font: ("Times New Roman","Noto Serif CJK SC"))
 		"式(" + context str(counter(heading).get().first() )+ "-" + str(it) +")"
 	})
 

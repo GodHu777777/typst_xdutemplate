@@ -18,7 +18,9 @@
 	})
 
 	set math.equation(numbering: it=>{
-		set text(font: ("Times New Roman","SimSun"))
+		// Windows: set text(font: ("Times New Roman","SimSun"))
+		// Linux:
+		set text(font: ("Times New Roman","Noto Serif CJK SC"))
 		"式(" + context numbering("A",counter(heading).get().first() )+ "-" + str(it) +")"
 	})
 

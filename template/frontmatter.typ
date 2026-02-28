@@ -15,7 +15,9 @@
 	ch-abstract
 	parbreak()
 	h(-2em) 
-	text(font: ("Times New Roman","SimHei"))[关键词：#ch-keywords ]
+	// Windows: text(font: ("Times New Roman","SimHei"))[关键词：#ch-keywords ]
+	// Linux:
+	text(font: ("Times New Roman","Noto Sans CJK SC"))[关键词：#ch-keywords ]
 	pagebreak()
 
 

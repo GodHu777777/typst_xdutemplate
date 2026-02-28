@@ -1,20 +1,24 @@
 #let config-dict = (
-  title: ("基于SIP多媒体系统的数据会议","研究与实现"),
-  class-number: [2101011],
-  student-number:[2101010025],
-  student-name: [张~~三],
-  school-name: [通信工程学院],
-  major-name: [通信工程],
-  teacher-name: [李~~四],
+  title: ("扩散大语言模型","水印技术的研究"),
+  class-number: [2203041],
+  student-number:[22009201367],
+  student-name: [胡~~更~~泓],
+  school-name: [计算机科学与技术学院],
+  major-name: [物联网工程],
+  teacher-name: [邓~~岳],
   teacherInXDU-name:(
     display: false,
     body: [（如无院内导师，则无需写此条）]
   ),
 
-	ch-heading-font: ("SimHei","SimSun","SimSun"),
+	// Windows 字体配置（已注释，如需在 Windows 上使用请取消注释）
+	// ch-heading-font: ("SimHei","SimSun","SimSun"),
+	// ch-main-font: "SimSun",
+	// Linux 字体配置
+	ch-heading-font: ("Noto Sans CJK SC","Noto Serif CJK SC","Noto Serif CJK SC"),
+	ch-main-font: "Noto Serif CJK SC",
 	en-heading-font: ("Times New Roman","Times New Roman","Times New Roman"),
   heading-fontsize: (16pt,14pt,12pt),
-	ch-main-font: "SimSun",
 	en-main-font: "Times New Roman",
   main-fontsize: 12pt,
   caption-fontsize: 10.5pt,
